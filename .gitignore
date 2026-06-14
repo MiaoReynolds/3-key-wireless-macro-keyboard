@@ -1,0 +1,9 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local exports and temporary files
+*.tmp
+*.bak
+*.log
